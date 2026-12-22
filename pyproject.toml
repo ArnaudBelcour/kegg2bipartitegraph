@@ -8,7 +8,7 @@ dynamic = ["version"]
 readme = "README.md"
 authors = [{name = "Arnaud Belcour"}]
 description = "Reconstruct metabolic bipartite graph using KEGG"
-license = {text = "GPL-3.0-or-later"}
+license = "GPL-3.0-or-later"
 
 dependencies = [
   'biopython',
